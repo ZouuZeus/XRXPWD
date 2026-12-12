@@ -40,7 +40,7 @@
         <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Zeus.Medium</item>
 
         <!-- Ripple -->
-        <item name="colorControlHighlight">#33FFFFD700</item>
+        <item name="colorControlHighlight">#33FFD700</item>
     </style>
 
     <!-- Splash Theme -->
@@ -82,7 +82,7 @@
     </style>
 
     <!-- Button Styles -->
-    <style name="Widget.Zeus.Button.Filled" parent="Widget.Material3.Button.Filled">
+    <style name="Widget.Zeus.Button.Filled" parent="Widget.Material3.Button.FilledButton">
         <item name="backgroundTint">@color/zeus_gold</item>
         <item name="android:textColor">@color/zeus_black</item>
         <item name="cornerRadius">16dp</item>
