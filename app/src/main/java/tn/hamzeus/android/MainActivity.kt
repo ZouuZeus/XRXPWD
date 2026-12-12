@@ -77,7 +77,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun setupGenerateButton() {
         binding.btnGenerate.setOnClickListener {
-            if (!validateInputs()) return
+            if (!validateInputs()) return@setOnClickListener
 
             val serial = binding.etSerialNumber.text.toString().trim()
             val pageCount = binding.etPageCount.text.toString().trim().toInt()
