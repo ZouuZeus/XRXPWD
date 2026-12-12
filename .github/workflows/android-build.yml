@@ -29,6 +29,9 @@ jobs:
           accept-android-sdk-licenses: true
           packages: platforms;android-34 build-tools;34.0.0 platform-tools cmdline-tools;latest
 
+      - name: Accept all SDK licenses
+        run: yes | sdkmanager --licenses
+
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
@@ -74,6 +77,9 @@ jobs:
           cmdline-tools-version: '12266719'
           accept-android-sdk-licenses: true
           packages: platforms;android-34 build-tools;34.0.0 platform-tools cmdline-tools;latest
+
+      - name: Accept all SDK licenses
+        run: yes | sdkmanager --licenses
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
