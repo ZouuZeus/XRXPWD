@@ -10,7 +10,7 @@ import android.view.animation.AccelerateDecelerateInterpolator
 import android.view.animation.OvershootInterpolator
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
-import androidx.core.view.animate
+import androidx.core.view.animate.animate
 import tn.hamzeus.android.databinding.ActivitySplashBinding
 
 class SplashActivity : AppCompatActivity() {

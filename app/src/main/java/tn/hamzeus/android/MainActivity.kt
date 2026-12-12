@@ -94,8 +94,8 @@ class MainActivity : AppCompatActivity() {
             binding.cardResult.animate().alpha(1f).setDuration(300).start()
 
             // Scroll to result
-            binding.nestedScrollView.post {
-                binding.nestedScrollView.smoothScrollTo(0, binding.cardResult.top)
+            binding.scrollView.post {
+                binding.scrollView.smoothScrollTo(0, binding.cardResult.top)
             }
         }
     }

@@ -22,15 +22,15 @@ object CodeCalculator {
     private val families = mapOf(
         "First" to FamilyConfig(
             pageCountWchar = 0x0450,  // 1104
-            multiplier = makeDouble(0x1EB851EC, 0x409E4A85)
+            multiplier = makeDouble(0x1EB851EC, 0x409E4A85L)
         ),
         "Second" to FamilyConfig(
             pageCountWchar = 0x03ED,  // 1005
-            multiplier = makeDouble(0xD052934B, 0x406839ED)
+            multiplier = makeDouble(0xD052934B, 0x406839EDL)
         ),
         "Third" to FamilyConfig(
             pageCountWchar = 0x038F,  // 911
-            multiplier = makeDouble(0x1EB851EC, 0x40901185)
+            multiplier = makeDouble(0x1EB851EC, 0x40901185L)
         )
     )
 
