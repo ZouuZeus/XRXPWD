@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme for Zeus Password Reset - Modern Dark with Gold Accent -->
+    <style name="Theme.ZeusPasswordReset" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color (Zeus Gold) -->
+        <item name="colorPrimary">@color/zeus_gold</item>
+        <item name="colorPrimaryVariant">@color/zeus_gold_dark</item>
+        <item name="colorOnPrimary">@color/zeus_black</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/zeus_gold</item>
+        <item name="colorSecondaryVariant">@color/zeus_gold_dark</item>
+        <item name="colorOnSecondary">@color/zeus_black</item>
+
+        <!-- Status bar and navigation -->
+        <item name="android:statusBarColor">@color/zeus_black</item>
+        <item name="android:navigationBarColor">@color/zeus_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Background and surfaces -->
+        <item name="android:windowBackground">@color/zeus_black</item>
+        <item name="colorSurface">@color/zeus_dark_gray</item>
+        <item name="colorSurfaceVariant">@color/zeus_gray</item>
+        <item name="colorOnSurface">@color/zeus_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/zeus_text_secondary</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/zeus_error</item>
+        <item name="colorOnError">@color/zeus_white</item>
+
+        <!-- Typography -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Zeus.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Zeus.HeadlineMedium</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Zeus.TitleLarge</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Zeus.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Zeus.BodyMedium</item>
+
+        <!-- Shape -->
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Zeus.Medium</item>
+
+        <!-- Ripple -->
+        <item name="colorControlHighlight">#33FFFFD700</item>
+    </style>
+
+    <!-- Splash Theme -->
+    <style name="Theme.ZeusPasswordReset.Splash" parent="Theme.ZeusPasswordReset">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">false</item>
+    </style>
+
+    <!-- Custom Text Appearances -->
+    <style name="TextAppearance.Zeus.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textColor">@color/zeus_gold</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="TextAppearance.Zeus.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/zeus_gold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Zeus.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/zeus_text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Zeus.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/zeus_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Zeus.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/zeus_text_secondary</item>
+    </style>
+
+    <!-- Custom Shapes -->
+    <style name="ShapeAppearance.Zeus.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Widget.Zeus.Button.Filled" parent="Widget.Material3.Button.Filled">
+        <item name="backgroundTint">@color/zeus_gold</item>
+        <item name="android:textColor">@color/zeus_black</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:paddingVertical">16dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Widget.Zeus.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/zeus_gold</item>
+        <item name="android:textColor">@color/zeus_gold</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:paddingVertical">14dp</item>
+    </style>
+
+    <style name="Widget.Zeus.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/zeus_gold</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">@color/zeus_text_muted</item>
+        <item name="android:textColorHint">@color/zeus_text_muted</item>
+        <item name="placeholderTextColor">@color/zeus_text_muted</item>
+        <item name="boxBackgroundColor">@color/zeus_dark_gray</item>
+    </style>
+
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Zeus Dark Theme Colors -->
+    <color name="zeus_black">#FF0A0A0A</color>
+    <color name="zeus_dark_gray">#FF1A1A1A</color>
+    <color name="zeus_gray">#FF2A2A2A</color>
+    <color name="zeus_light_gray">#FF3A3A3A</color>
+    <color name="zeus_divider">#FF333333</color>
+
+    <color name="zeus_gold">#FFFFD700</color>
+    <color name="zeus_gold_dark">#FFE6C200</color>
+    <color name="zeus_gold_light">#FFFFEB3B</color>
+
+    <color name="zeus_white">#FFFFFFFF</color>
+    <color name="zeus_text_primary">#FFE0E0E0</color>
+    <color name="zeus_text_secondary">#FFB0B0B0</color>
+    <color name="zeus_text_muted">#FF808080</color>
+
+    <color name="zeus_error">#FFCF6679</color>
+    <color name="zeus_success">#FF4CAF50</color>
+
+    <!-- Material Theme Colors -->
+    <color name="md_theme_dark_primary">#FFFFD700</color>
+    <color name="md_theme_dark_on_primary">#FF000000</color>
+    <color name="md_theme_dark_primary_container">#FFC5B358</color>
+    <color name="md_theme_dark_on_primary_container">#FF000000</color>
+    <color name="md_theme_dark_secondary">#FFFFD700</color>
+    <color name="md_theme_dark_on_secondary">#FF000000</color>
+    <color name="md_theme_dark_secondary_container">#FF4A4000</color>
+    <color name="md_theme_dark_on_secondary_container">#FFFFFFFF</color>
+    <color name="md_theme_dark_tertiary">#FFFFD700</color>
+    <color name="md_theme_dark_on_tertiary">#FF000000</color>
+    <color name="md_theme_dark_tertiary_container">#FF4A4000</color>
+    <color name="md_theme_dark_on_tertiary_container">#FFFFFFFF</color>
+    <color name="md_theme_dark_error">#FFCF6679</color>
+    <color name="md_theme_dark_on_error">#FF000000</color>
+    <color name="md_theme_dark_error_container">#FF93000A</color>
+    <color name="md_theme_dark_on_error_container">#FFFFFFFF</color>
+    <color name="md_theme_dark_background">#FF0A0A0A</color>
+    <color name="md_theme_dark_on_background">#FFE0E0E0</color>
+    <color name="md_theme_dark_surface">#FF1A1A1A</color>
+    <color name="md_theme_dark_on_surface">#FFE0E0E0</color>
+    <color name="md_theme_dark_surface_variant">#FF2A2A2A</color>
+    <color name="md_theme_dark_on_surface_variant">#FFB0B0B0</color>
+    <color name="md_theme_dark_outline">#FF808080</color>
+    <color name="md_theme_dark_outline_variant">#FF3A3A3A</color>
+    <color name="md_theme_dark_shadow">#FF000000</color>
+    <color name="md_theme_dark_scrim">#FF000000</color>
+    <color name="md_theme_dark_inverse_surface">#FFE0E0E0</color>
+    <color name="md_theme_dark_inverse_on_surface">#FF0A0A0A</color>
+    <color name="md_theme_dark_inverse_primary">#FFB8860B</color>
+    <color name="md_theme_dark_primary_fixed">#FFFFD700</color>
+    <color name="md_theme_dark_on_primary_fixed">#FF000000</color>
+    <color name="md_theme_dark_primary_fixed_dim">#FFFFC107</color>
+    <color name="md_theme_dark_on_primary_fixed_variant">#FF5A4D00</color>
+    <color name="md_theme_dark_secondary_fixed">#FFFFD700</color>
+    <color name="md_theme_dark_on_secondary_fixed">#FF000000</color>
+    <color name="md_theme_dark_secondary_fixed_dim">#FFFFC107</color>
+    <color name="md_theme_dark_on_secondary_fixed_variant">#FF5A4D00</color>
+    <color name="md_theme_dark_tertiary_fixed">#FFFFD700</color>
+    <color name="md_theme_dark_on_tertiary_fixed">#FF000000</color>
+    <color name="md_theme_dark_tertiary_fixed_dim">#FFFFC107</color>
+    <color name="md_theme_dark_on_tertiary_fixed_variant">#FF5A4D00</color>
+    <color name="md_theme_dark_surface_dim">#FF0A0A0A</color>
+    <color name="md_theme_dark_surface_bright">#FF3A3A3A</color>
+</resources>

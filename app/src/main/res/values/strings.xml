@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">XRXPWD</string>
+    <string name="serial_number_hint">Serial Number (last 6 digits used)</string>
+    <string name="page_count_hint">Page Count / Total Impressions</string>
+    <string name="generate_code">Generate 12-Digit Code</string>
+    <string name="result_label">12-Digit Code:</string>
+    <string name="copy_code">Copy Code</string>
+    <string name="code_copied">Code copied to clipboard!</string>
+    <string name="error_serial">Please enter a serial number</string>
+    <string name="error_page_count">Please enter a valid page count</string>
+    <string name="family_label">Product Family</string>
+    <string name="family_first">First</string>
+    <string name="family_second">Second</string>
+    <string name="family_third">Third</string>
+    <string name="auto_detect">Auto Detect</string>
+    <string name="how_it_works">Uses the rightmost 6 digits of serial number and page count to compute a 12-digit reset code with 4343 prefix.</string>
+</resources>
