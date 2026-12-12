@@ -29,6 +29,12 @@ jobs:
           ndk-version: r27b
           build-tools: '34.0.0'
           cmdline-tools: latest
+          licenses: 'android-sdk-license|android-sdk-preview-license'
+
+      - name: Install Android SDK packages
+        run: |
+          yes | sdkmanager --licenses
+          sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools"
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
@@ -76,6 +82,12 @@ jobs:
           ndk-version: r27b
           build-tools: '34.0.0'
           cmdline-tools: latest
+          licenses: 'android-sdk-license|android-sdk-preview-license'
+
+      - name: Install Android SDK packages
+        run: |
+          yes | sdkmanager --licenses
+          sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools"
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
