@@ -19,33 +19,31 @@ object CodeCalculator {
     private const val DEFAULT_FAMILY = "First"
 
     // Family constant tables (from binary analysis)
+    // Multipliers stored as raw 64-bit IEEE 754 double bits (lo32, hi32)
     private val families = mapOf(
         "First" to FamilyConfig(
             pageCountWchar = 0x0450,  // 1104
-            multiplier = makeDouble(0x1EB851EC, 0x409E4A85L)
+            multiplierBits = 0x409E4A851EB851ECL
         ),
         "Second" to FamilyConfig(
             pageCountWchar = 0x03ED,  // 1005
-            multiplier = makeDouble(0xD052934B, 0x406839EDL)
+            multiplierBits = 0x406839EDD052934BL
         ),
         "Third" to FamilyConfig(
             pageCountWchar = 0x038F,  // 911
-            multiplier = makeDouble(0x1EB851EC, 0x40901185L)
+            multiplierBits = 0x409011851EB851ECL
         )
     )
 
     data class FamilyConfig(
         val pageCountWchar: Int,
-        val multiplier: Double
+        val multiplierBits: Long
     )
 
     /**
-     * Packs two 32-bit integers into an IEEE 754 double (little-endian)
+     * Converts 64-bit IEEE 754 double bits to Double
      */
-    private fun makeDouble(lo: Int, hi: Int): Double {
-        val raw = (hi.toLong() shl 32) or (lo.toLong() and 0xFFFFFFFFL)
-        return longBitsToDouble(raw)
-    }
+    private fun bitsToDouble(bits: Long): Double = longBitsToDouble(bits)
 
     /**
      * Detects family from serial number (always "First" based on binary analysis)
@@ -85,7 +83,8 @@ object CodeCalculator {
         // Step 3: Apply formula
         // result = (page_count_wchar + serial_last6 + page_divisor) * multiplier
         val pageCountWchar = config.pageCountWchar.toDouble()
-        val result = (pageCountWchar + serialLast6 + pageDivisor) * config.multiplier
+        val multiplier = bitsToDouble(config.multiplierBits)
+        val result = (pageCountWchar + serialLast6 + pageDivisor) * multiplier
 
         // Step 4: Integer part, normalized to 12 digits with 4343 prefix
         val resultInt = floor(result).toLong()
