@@ -1,7 +1,5 @@
-# This .spec config file tells Buildozer an app's requirements for being built.
-#
-# It largely follows the syntax of an .ini file.
-# See the end of the file for more details and warnings about common mistakes.
+# Shipit OS generated buildozer.spec
+# Edit title / package.name / requirements as needed, then re-run shipit.
 
 [app]
 
@@ -37,7 +35,6 @@ orientation = portrait
 
 # (bool) Indicate if the application should be fullscreen or not
 fullscreen = 1
-
 #------------------------------------------------------------------------------
 # Android specific
 #------------------------------------------------------------------------------
@@ -48,6 +45,8 @@ android.ndk = 25b
 android.accept_sdk_license = True
 android.archs = armeabi-v7a
 android.logcat_filters = *:S python:D
+
+# Detected entry: main.py
 
 #------------------------------------------------------------------------------
 # Buildozer settings
